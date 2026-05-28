@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Declaring "navigation" here causes Android Auto to treat PoloStream as a
+  navigation app.  Navigation apps are the only non-OEM category that can call
+  AppManager.setSurfaceCallback() to obtain a raw Surface and render arbitrary
+  content on the car screen — which is exactly how we project the WebView
+  without triggering the video-streaming restriction.
+-->
+<automotiveApp>
+    <uses name="navigation"/>
+    <uses name="template"/>
+</automotiveApp>
