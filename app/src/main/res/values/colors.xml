@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#E50914</color>
+    <color name="primary_dark">#B20710</color>
+    <color name="background">#0F0F0F</color>
+    <color name="card_background">#1C1C1C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="divider">#2A2A2A</color>
+    <color name="youtube_red">#FF0000</color>
+    <color name="netflix_red">#E50914</color>
+    <color name="accent">#FF4444</color>
+</resources>
